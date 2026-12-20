@@ -1,0 +1,21 @@
+{
+  "name": "portfolio-3d-models",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "car": "node car.mjs ../../models/car/default",
+    "crossroads": "node crossroads.mjs source/crossroads-base.glb ../../models/crossroads/static/base.glb",
+    "info": "node info.mjs source/information-base.glb ../../models/information/static/base.glb ../../models/information/baguette/base.glb",
+    "intro": "node intro.mjs source/intro-base.glb ../../models/intro/static",
+    "letters": "node letters.mjs ../../models/intro/letters",
+    "matcaps": "python3 matcaps.py ../../models/matcaps"
+  },
+  "dependencies": {
+    "@gltf-transform/core": "^4.0.0",
+    "@gltf-transform/extensions": "^4.0.0",
+    "draco3dgltf": "^1.5.7",
+    "earcut": "^3.0.0",
+    "opentype.js": "^2.0.0",
+    "@gltf-transform/functions": "^4.0.0"
+  }
+}

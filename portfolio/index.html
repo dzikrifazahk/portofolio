@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Dzikri Faza Hauna Kusnadi — AI Engineer & Data Scientist building LLM applications, RAG, chatbots, and AI agents for real business use. Builder of Astrid AI at Indosat Ooredoo Hutchison.">
+    <meta name="keywords"
+        content="AI Engineer, Data Scientist, AI Agents, LLM, RAG, Chatbot, LangGraph, LangChain, Copilot Studio, Full Stack Developer">
+    <meta name="author" content="Dzikri Faza Hauna Kusnadi">
+    <title>Dzikri Faza | AI Engineer &amp; Data Scientist</title>
+
+    <!-- Styles: base -> layout -> components -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Content (data.js) is rendered by ui.js -> render.js -->
+    <script type="module" src="js/ui.js"></script>
+</head>
+
+<body>
+    <!-- ========== Navigation ========== -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="/" class="nav-home" title="Back to 3D experience">&larr; 3D Experience</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#awards" class="nav-link">Awards</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== Hero (static for fast first paint + SEO) ========== -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span>Open to Opportunities</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="greeting">Hi, I'm</span>
+                        <span class="name">Dzikri Faza</span>
+                        <span class="gradient-text">AI Engineer &amp; Data Scientist</span>
+                    </h1>
+                    <div class="hero-meta">
+                        <div class="hero-role">Data Scientist @ Indosat Ooredoo Hutchison &middot; Builder of Astrid AI</div>
+                        <div class="hero-location">Indonesia</div>
+                    </div>
+                    <div class="hero-tags">
+                        <span class="hero-pill">AI Agents</span>
+                        <span class="hero-pill">RAG</span>
+                        <span class="hero-pill">Conversational AI</span>
+                        <span class="hero-pill">Workflow Automation</span>
+                        <span class="hero-pill">Full Stack</span>
+                    </div>
+                    <p class="hero-description">
+                        AI Engineer and Data Scientist with 3+ years of experience in software and AI engineering,
+                        building LLM applications, RAG, chatbots, and AI agents for real business use.
+                    </p>
+                    <p class="hero-note">
+                        Built <strong>Astrid AI</strong> at <strong>Indosat Ooredoo Hutchison (IOH)</strong>, an HR AI
+                        agent available to 3,000+ employees that resolves ~90% of employee questions without HR team
+                        involvement.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Projects</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M7 10L13 10M13 10L10 7M13 10L10 13" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                        <a href="resume/CV-Dzikri-Faza.pdf" class="btn btn-secondary" download>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M10 13V3M10 13L7 10M10 13L13 10M3 17H17" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                            <span>Download CV</span>
+                        </a>
+                    </div>
+                    <!-- Stats injected from data.js (#hero-stats) -->
+                    <div class="hero-stats" id="hero-stats"></div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <div class="image-frame">
+                            <!-- To use a photo: put it in img/ and replace this div with
+                                 <img src="img/your-photo.jpg" alt="Dzikri Faza Hauna Kusnadi"> -->
+                            <div class="monogram" role="img" aria-label="Dzikri Faza Hauna Kusnadi">
+                                <span class="monogram__letters">DF</span>
+                                <span class="monogram__caption">@dzikrifazahk</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== About (static) ========== -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Get to know me</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-main">
+                    <p class="lead">
+                        I build <strong>LLM applications, RAG systems, chatbots, and AI agents</strong> that solve
+                        real business problems, and I take them from idea to production.
+                    </p>
+                    <p>
+                        As a <strong>Data Scientist at Indosat Ooredoo Hutchison</strong>, I designed and built
+                        <strong>Astrid AI</strong>, an HR AI agent for 3,000+ employees. It runs on Python, LangGraph,
+                        LangChain, and Microsoft Copilot Studio. It answers from HR policies, employee guides, and
+                        HRIS data, automates reference and salary letters, and connects to Microsoft Teams, Power
+                        Automate, Yellow.ai, and Twilio. In production it handles 1,000+ requests per day with zero
+                        reported downtime.
+                    </p>
+                    <p>
+                        Before that I spent several years as a <strong>full-stack and backend developer</strong>,
+                        mostly in healthcare. I integrated 200+ medical devices into a laboratory information system,
+                        bridged hospital and community health center systems with SATUSEHAT, and built a digital
+                        medical check-up app and a cervical cancer detection support app.
+                    </p>
+                    <p>
+                        I hold a <strong>Bachelor of Software Engineering</strong> from Politeknik Negeri Indramayu
+                        (GPA 3.81/4.00) and have competed in many hackathons, including a <strong>1st place at
+                        Hackathon KMIPN VI (2024)</strong>. I work with Google Cloud (Vertex AI, Gemini Enterprise)
+                        and Microsoft 365.
+                    </p>
+                </div>
+                <div class="about-highlights">
+                    <div class="highlight-card">
+                        <div class="highlight-icon">🎯</div>
+                        <h3>What I Do</h3>
+                        <ul>
+                            <li>AI Agent &amp; Chatbot Development</li>
+                            <li>Retrieval-Augmented Generation (RAG)</li>
+                            <li>Conversational AI &amp; Prompt Engineering</li>
+                            <li>Workflow Automation &amp; RPA</li>
+                            <li>API &amp; System Integration</li>
+                            <li>Full-Stack Web Development &amp; DevOps</li>
+                        </ul>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">🏆</div>
+                        <h3>Highlights</h3>
+                        <ul>
+                            <li>Astrid AI: ~90% of HR questions resolved without HR</li>
+                            <li>200+ medical devices integrated into a LIS</li>
+                            <li>1st Winner, Hackathon KMIPN VI (2024)</li>
+                            <li>1st Winner, Vacathon Dinas Pariwisata Bandung (2022)</li>
+                            <li>Best graduate award in the competition field (2024)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Education (rendered: #education-timeline) ========== -->
+    <section id="education" class="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Academic Background</span>
+                <h2 class="section-title">Education</h2>
+            </div>
+            <div class="timeline" id="education-timeline"></div>
+        </div>
+    </section>
+
+    <!-- ========== Experience (rendered: #experience-grid) ========== -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Professional Journey</span>
+                <h2 class="section-title">Work Experience</h2>
+            </div>
+            <div class="experience-grid" id="experience-grid"></div>
+        </div>
+    </section>
+
+    <!-- ========== Certifications (rendered) ========== -->
+    <section id="certifications" class="publications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Continuous Learning</span>
+                <h2 class="section-title">Certifications</h2>
+            </div>
+            <div class="publications-filter certifications-filter" id="certifications-filter"></div>
+            <div class="publications-list" id="certifications-list"></div>
+        </div>
+    </section>
+
+    <!-- ========== Skills (rendered: #skills-showcase) ========== -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Technical Arsenal</span>
+                <h2 class="section-title">Skills &amp; Tools</h2>
+            </div>
+            <div class="skills-showcase" id="skills-showcase"></div>
+        </div>
+    </section>
+
+    <!-- ========== Interactive Projects (rendered) ========== -->
+    <section id="projects" class="projects-interactive">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Featured Work</span>
+                <h2 class="section-title">Project Showcase</h2>
+            </div>
+            <div class="projects-tabs" id="projects-tabs"></div>
+            <div class="projects-showcase" id="projects-showcase"></div>
+        </div>
+    </section>
+
+    <!-- ========== Organizations (rendered: #organizations-timeline) ========== -->
+    <section id="organizations" class="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Beyond Work</span>
+                <h2 class="section-title">Organizations</h2>
+            </div>
+            <div class="timeline" id="organizations-timeline"></div>
+        </div>
+    </section>
+
+    <!-- ========== Awards (rendered: #awards-grid) ========== -->
+    <section id="awards" class="awards">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Recognition</span>
+                <h2 class="section-title">Awards &amp; Honors</h2>
+            </div>
+            <div class="awards-grid" id="awards-grid"></div>
+        </div>
+    </section>
+
+    <!-- ========== Contact (rendered: #contact-grid) ========== -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Let's Connect</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-description">
+                    Open to roles and collaborations on AI agents, LLM applications, and automation
+                </p>
+            </div>
+            <div class="contact-grid" id="contact-grid"></div>
+        </div>
+    </section>
+
+    <!-- ========== Footer ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Dzikri Faza Hauna Kusnadi</h3>
+                    <p>AI Engineer &amp; Data Scientist</p>
+                </div>
+                <div class="footer-links">
+                    <a href="/">3D Experience</a>
+                    <a href="#home">Home</a>
+                    <a href="#education">Education</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Dzikri Faza Hauna Kusnadi. All rights reserved.</p>
+                <p>Bachelor of Software Engineering &middot; Politeknik Negeri Indramayu</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <title>Dzikri Faza — AI Engineer &amp; Data Scientist</title>
+    <meta name="description" content="AI Engineer and Data Scientist building LLM applications, RAG, chatbots, and AI agents for real business use. Builder of Astrid AI at Indosat Ooredoo Hutchison." />
+
+    <meta itemprop=name content="Dzikri Faza — AI Engineer &amp; Data Scientist">
+    <meta itemprop="description" content="AI Engineer and Data Scientist building LLM applications, RAG, chatbots, and AI agents for real business use. Builder of Astrid AI at Indosat Ooredoo Hutchison.">
+    <meta itemprop="image" content="https://dzikrifaza.my.id/social/share-1200x630.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dzikri Faza — AI Engineer &amp; Data Scientist">
+    <meta name="twitter:description" content="AI Engineer and Data Scientist building LLM applications, RAG, chatbots, and AI agents for real business use. Builder of Astrid AI at Indosat Ooredoo Hutchison.">
+    <meta name="twitter:image" content="https://dzikrifaza.my.id/social/share-1200x630.png">
+
+    <meta property="og:site_name" content="Dzikri Faza — AI Engineer &amp; Data Scientist">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dzikrifaza.my.id">
+    <meta property="og:title" content="Dzikri Faza — AI Engineer &amp; Data Scientist">
+    <meta property="og:description" content="AI Engineer and Data Scientist building LLM applications, RAG, chatbots, and AI agents for real business use. Builder of Astrid AI at Indosat Ooredoo Hutchison.">
+    <meta property="og:image" content="https://dzikrifaza.my.id/social/share-1200x630.png">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+    <link rel="manifest" href="/favicon/site.webmanifest">
+    <link rel="mask-icon" href="/favicon/safari-pinned-tab.svg" color="#2f6fdb">
+    <meta name="apple-mobile-web-app-title" content="Dzikri Faza">
+    <meta name="application-name" content="Dzikri Faza">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Inter:wght@300;400;600;700;900&family=JetBrains+Mono:wght@400;700&display=block" rel="stylesheet">
+  <script type="module" crossorigin src="/assets/index-j0mmG_Hx.js?v=dz3"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-NqgY4DDW.css">
+  <style>
+    /* Landing overlay: a title card before START, a slim bar while driving */
+    .name-overlay { display: none; }
+    .df { --ink: #ffffff; --ink-soft: rgba(255, 255, 255, 0.78); --ink-faint: rgba(255, 255, 255, 0.55);
+          --navy: #0b2a66; --line: rgba(255, 255, 255, 0.28);
+          position: fixed; inset: 0; z-index: 10; pointer-events: none;
+          font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; color: var(--ink);
+          -webkit-font-smoothing: antialiased; }
+    .df a, .df button { pointer-events: auto; }
+
+    /* top bar */
+    .df-bar { position: absolute; top: 0; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between;
+              gap: 24px; padding: 20px 32px;
+              transition: opacity .6s ease, transform .6s ease, background .4s ease, padding .4s ease; }
+    .df-brand { display: flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; }
+    .df-mark { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center;
+               background: var(--ink); color: var(--navy); font-weight: 900; font-size: 14px; letter-spacing: -0.02em; }
+    .df-brand__name { font-weight: 700; font-size: 15px; line-height: 1.15; }
+    .df-brand__role { display: block; font-weight: 400; font-size: 12px; color: var(--ink-soft); }
+    .df-nav { display: flex; align-items: center; gap: 22px; font-size: 14px; }
+    .df-nav a { color: var(--ink-soft); text-decoration: none; transition: color .2s ease; }
+    .df-nav a:hover { color: var(--ink); }
+    .df-nav .df-btn { margin-left: 4px; }
+
+    .df-btn { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 18px; border-radius: 10px;
+              font: 600 14px/1 'Inter', sans-serif; text-decoration: none; cursor: pointer;
+              transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease; }
+    .df-btn--light { background: var(--ink); color: var(--navy) !important; border: 1px solid var(--ink); }
+    .df-btn--light:hover { background: #dbeafe; border-color: #dbeafe; }
+    .df-btn:active { transform: translateY(1px); }
+
+    /* "email copied" toast */
+    .df-toast { position: absolute; top: 76px; right: 32px; display: flex; align-items: center; gap: 10px; padding: 12px 16px;
+                border-radius: 12px; font-size: 14px; color: var(--ink); pointer-events: none;
+                background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.45);
+                -webkit-backdrop-filter: blur(16px) saturate(170%); backdrop-filter: blur(16px) saturate(170%);
+                box-shadow: inset 0 1px 1px rgba(255,255,255,.7), 0 14px 34px rgba(11, 42, 102, .25);
+                opacity: 0; transform: translateY(-6px); transition: opacity .25s ease, transform .25s ease; }
+    .df-toast.is-on { opacity: 1; transform: none; }
+    .df-toast b { font-weight: 600; }
+    .is-started .df-toast { top: 66px; right: 24px; }
+    @media (max-width: 760px) { .df-toast { left: 16px; right: 16px; top: 68px; } }
+
+    /* title card (before START) */
+    .df-hero { position: absolute; left: 0; right: 0; top: 13vh; text-align: center; padding: 0 24px;
+               transition: opacity .5s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+    .df-hero__name { margin: 0; font-weight: 900; font-size: clamp(44px, 7.4vw, 104px); line-height: .95;
+                     letter-spacing: -0.035em; text-shadow: 0 10px 40px rgba(11, 42, 102, 0.25); }
+    .df-hero__pitch { max-width: 560px; margin: 18px auto 0; font-size: 17px; line-height: 1.55; color: var(--ink-soft); }
+    .df-hero__pitch b { color: var(--ink); font-weight: 600; }
+
+    /* ignition-style start button */
+    .df-cta { position: absolute; left: 50%; top: 58vh; transform: translate(-50%, -50%); display: flex; flex-direction: column;
+              align-items: center; gap: 22px; transition: opacity .5s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+    .df-ignite { --size: 148px; --load: var(--df-load, 0); position: relative; width: var(--size); height: var(--size); padding: 0;
+                 border: 0; border-radius: 50%; background: none; cursor: pointer; color: var(--ink); -webkit-tap-highlight-color: transparent; }
+    .df-ignite:disabled { cursor: progress; }
+    /* progress ring: fills while the world loads */
+    .df-ignite__ring { position: absolute; inset: 0; border-radius: 50%;
+                       background: conic-gradient(var(--ink) calc(var(--load) * 360deg), rgba(255, 255, 255, 0.22) 0);
+                       -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px));
+                               mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px)); }
+    /* halo that ripples out once it's ready */
+    .df-ignite__halo { position: absolute; inset: 0; border-radius: 50%; border: 2px solid rgba(255, 255, 255, 0.7); opacity: 0; }
+    .is-ready .df-ignite__halo { animation: dfHalo 2.4s cubic-bezier(.2,.6,.3,1) infinite; }
+    @keyframes dfHalo { 0% { transform: scale(1); opacity: .7; } 70%, 100% { transform: scale(1.55); opacity: 0; } }
+    /* frosted-glass core */
+    .df-ignite__core { position: absolute; inset: 14px; border-radius: 50%; display: grid; place-content: center; justify-items: center; gap: 6px;
+                       overflow: hidden; isolation: isolate;
+                       background: linear-gradient(160deg, rgba(255,255,255,.34) 0%, rgba(255,255,255,.12) 55%, rgba(255,255,255,.2) 100%);
+                       -webkit-backdrop-filter: blur(16px) saturate(170%); backdrop-filter: blur(16px) saturate(170%);
+                       border: 1px solid rgba(255,255,255,.55);
+                       box-shadow: inset 0 1px 1px rgba(255,255,255,.9), inset 0 -12px 24px rgba(255,255,255,.12),
+                                   inset 0 0 0 1px rgba(255,255,255,.08), 0 18px 40px rgba(11, 42, 102, 0.28);
+                       text-shadow: 0 1px 8px rgba(11, 42, 102, .35);
+                       transition: transform .25s cubic-bezier(.3,.7,.3,1.4), background .3s ease, box-shadow .3s ease; }
+    /* specular highlight across the top, and a soft glint at the bottom */
+    .df-ignite__core::before { content: ""; position: absolute; z-index: -1; left: 12%; right: 12%; top: 5%; height: 46%; border-radius: 50%;
+                               background: linear-gradient(180deg, rgba(255,255,255,.55), rgba(255,255,255,0)); }
+    .df-ignite__core::after { content: ""; position: absolute; z-index: -1; left: 30%; right: 30%; bottom: 7%; height: 14%; border-radius: 50%;
+                              background: radial-gradient(closest-side, rgba(255,255,255,.45), rgba(255,255,255,0)); }
+    .df-ignite__core svg { width: 24px; height: 24px; opacity: .55; transition: opacity .3s ease, color .3s ease; }
+    .df-ignite__label { font: 800 17px/1 'Inter', sans-serif; letter-spacing: 0.08em; }
+    .df-ignite__pct { font: 600 12px/1 'JetBrains Mono', monospace; color: var(--ink-soft); }
+    .df-ignite .df-ignite__label { display: none; }
+    .is-ready .df-ignite .df-ignite__label { display: block; }
+    .is-ready .df-ignite .df-ignite__pct { display: none; }
+    .is-ready .df-ignite__core svg { opacity: 1; color: #ffffff; filter: drop-shadow(0 0 6px rgba(186, 230, 253, .9)); }
+    .is-ready .df-ignite:hover .df-ignite__core,
+    .is-ready .df-ignite:focus-visible .df-ignite__core { transform: scale(1.05); background: linear-gradient(160deg, rgba(255,255,255,.46) 0%, rgba(255,255,255,.18) 55%, rgba(255,255,255,.28) 100%);
+      box-shadow: inset 0 1px 1px rgba(255,255,255,1), inset 0 -12px 24px rgba(255,255,255,.18), 0 22px 48px rgba(11, 42, 102, 0.34), 0 0 0 10px rgba(255,255,255,.12); }
+    .df-ignite:focus-visible { outline: none; }
+    /* pressed: the core sinks, the ring flashes, a shockwave covers the screen */
+    .is-igniting .df-ignite__core { transform: scale(.9) !important; background: rgba(255,255,255,.6); }
+    .is-igniting .df-ignite__halo { animation: none; }
+    .df-wave { position: fixed; left: 50%; top: 58vh; width: 148px; height: 148px; margin: -74px 0 0 -74px; border-radius: 50%;
+               pointer-events: none; background: radial-gradient(circle, rgba(255,255,255,.95) 0 55%, rgba(255,255,255,0) 70%); opacity: 0; z-index: 11; }
+    .is-igniting .df-wave { animation: dfWave 1.1s cubic-bezier(.3,.6,.2,1) forwards; }
+    @keyframes dfWave { 0% { transform: scale(.6); opacity: 0; } 25% { opacity: .9; } 100% { transform: scale(24); opacity: 0; } }
+    .df-cta__hint { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--ink-faint); white-space: nowrap; }
+    .df kbd { display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 5px; border-radius: 5px;
+              border: 1px solid var(--line); font: 600 11px/1 'JetBrains Mono', monospace; color: var(--ink-soft); }
+
+    @keyframes dfIn { from { opacity: 0; translate: 0 12px; } to { opacity: 1; translate: 0 0; } }
+    .df-bar, .df-hero, .df-cta { animation: dfIn .9s cubic-bezier(.2,.7,.2,1) .2s both; }
+    .df-cta { animation-delay: .45s; }
+    .is-started .df-hero { animation: none; opacity: 0; transform: translateY(-40px); }
+    .is-started .df-cta { animation: none; opacity: 0; transform: translate(-50%, -50%) scale(.85); }
+    .is-started .df-hero *, .is-started .df-cta * { pointer-events: none; }
+
+    /* links to the full portfolio only appear once driving */
+    .df-nav .df-btn { display: none; }
+    .is-started .df-nav .df-btn { display: inline-flex; animation: dfIn .6s ease .8s both; }
+    .is-started .df-bar { padding: 14px 24px; }
+    .is-started .df-brand__role { display: none; }
+
+    @media (max-width: 760px) {
+      .df-bar { padding: 14px 16px; }
+      .df-nav a:not(.df-btn) { display: none; }
+      .df-hero { top: 11vh; }
+      .df-hero__pitch { font-size: 15px; }
+      .df-cta, .df-wave { top: 60vh; }
+      .df-cta__hint { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .df-bar, .df-hero { transition: opacity .3s ease; transform: none !important; }
+      .is-ready .df-ignite__halo, .is-igniting .df-wave { animation: none; }
+    }
+  </style>
+</head>
+<body>
+
+    <canvas class="canvas js-canvas"></canvas>
+
+    <div class="df" id="name-overlay">
+        <header class="df-bar">
+            <div class="df-brand">
+                <span class="df-mark" aria-hidden="true">DF</span>
+                <span class="df-brand__name">Dzikri Faza<span class="df-brand__role">AI Engineer &amp; Data Scientist</span></span>
+            </div>
+            <nav class="df-nav" aria-label="Links">
+                <a href="https://github.com/dzikrifazahk" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/dzikrifazahk/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="mailto:dzikrifazahk@gmail.com" id="df-email">Email</a>
+                <a class="df-btn df-btn--light" href="/portfolio/">Full portfolio</a>
+            </nav>
+        </header>
+
+        <div class="df-toast" id="df-toast" role="status" aria-live="polite"></div>
+
+        <section class="df-hero">
+            <h1 class="df-hero__name">Dzikri Faza</h1>
+            <p class="df-hero__pitch">I build <b>AI agents, RAG systems and chatbots</b> for real business use, currently on Astrid AI at Indosat Ooredoo Hutchison.</p>
+        </section>
+
+        <div class="df-cta">
+            <button class="df-ignite" type="button" id="df-start" disabled aria-label="Start driving">
+                <span class="df-ignite__halo"></span>
+                <span class="df-ignite__ring"></span>
+                <span class="df-ignite__core">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v8"/><path d="M6.4 6.9a8 8 0 1 0 11.2 0"/></svg>
+                    <span class="df-ignite__label">START</span>
+                    <span class="df-ignite__pct" id="df-pct">0%</span>
+                </span>
+            </button>
+            <div class="df-cta__hint">Press <kbd>Enter</kbd> or click, then drive with <kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd></div>
+        </div>
+        <div class="df-wave" aria-hidden="true"></div>
+    </div>
+    <script>
+        (function () {
+            var body = document.body, root = document.documentElement;
+            var btn = document.getElementById('df-start'), pct = document.getElementById('df-pct');
+            function ready() { return body.classList.contains('is-ready') && !body.classList.contains('is-started') && !body.classList.contains('is-igniting'); }
+            new MutationObserver(function () { btn.disabled = !ready(); })
+                .observe(body, { attributes: true, attributeFilter: ['class'] });
+            new MutationObserver(function () {
+                var v = parseFloat(getComputedStyle(root).getPropertyValue('--df-load')) || 0;
+                pct.textContent = Math.round(v * 100) + '%';
+            }).observe(root, { attributes: true, attributeFilter: ['style'] });
+            function ignite() {
+                if (!ready()) return;
+                body.classList.add('is-igniting');
+                btn.blur();
+                setTimeout(function () { if (window.dfStart) window.dfStart(); }, 320);
+            }
+            btn.addEventListener('click', ignite);
+
+            // Email: mailto only works with a configured mail app, so also copy the address
+            var email = document.getElementById('df-email'), toast = document.getElementById('df-toast'), toastTimer;
+            email.addEventListener('click', function () {
+                var addr = email.getAttribute('href').replace('mailto:', '');
+                function show(msg) {
+                    toast.innerHTML = msg; toast.classList.add('is-on');
+                    clearTimeout(toastTimer); toastTimer = setTimeout(function () { toast.classList.remove('is-on'); }, 3200);
+                }
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(addr).then(function () { show('Email copied: <b>' + addr + '</b>'); },
+                                                             function () { show('Email: <b>' + addr + '</b>'); });
+                } else { show('Email: <b>' + addr + '</b>'); }
+            });
+            window.addEventListener('keydown', function (e) {
+                if ((e.key === 'Enter' || e.key === ' ') && ready()) { e.preventDefault(); ignite(); }
+            });
+        })();
+    </script>
+
+    <div class="threejs-journey is-hover-none js-threejs-journey">
+    </div>
+
+
+</body>
+</html>
