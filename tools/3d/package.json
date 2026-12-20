@@ -7,8 +7,9 @@
     "crossroads": "node crossroads.mjs source/crossroads-base.glb ../../models/crossroads/static/base.glb",
     "info": "node info.mjs source/information-base.glb ../../models/information/static/base.glb ../../models/information/baguette/base.glb",
     "intro": "node intro.mjs source/intro-base.glb ../../models/intro/static",
-    "letters": "node letters.mjs ../../models/intro/letters",
-    "matcaps": "python3 matcaps.py ../../models/matcaps"
+    "letters": "node letters.mjs ../../models/intro/letters \"/System/Library/Fonts/Supplemental/Arial Black.ttf\" DZIKRFAEXPNC",
+    "matcaps": "python3 matcaps.py ../../models/matcaps",
+    "experience": "node experience.mjs ../../models/experience/static"
   },
   "dependencies": {
     "@gltf-transform/core": "^4.0.0",
