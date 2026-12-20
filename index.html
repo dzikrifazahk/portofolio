@@ -86,7 +86,7 @@
     /* title card (before START) */
     .df-hero { position: absolute; left: 0; right: 0; top: 13vh; text-align: center; padding: 0 24px;
                transition: opacity .5s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
-    .df-hero__name { margin: 0; font-weight: 900; font-size: clamp(44px, 7.4vw, 104px); line-height: .95;
+    .df-hero__name { margin: 0 auto; max-width: 1100px; font-weight: 900; font-size: clamp(40px, 5.6vw, 84px); line-height: 1; text-wrap: balance;
                      letter-spacing: -0.035em; text-shadow: 0 10px 40px rgba(11, 42, 102, 0.25); }
     .df-hero__pitch { max-width: 560px; margin: 18px auto 0; font-size: 17px; line-height: 1.55; color: var(--ink-soft); }
     .df-hero__pitch b { color: var(--ink); font-weight: 600; }
@@ -191,7 +191,7 @@
         <div class="df-toast" id="df-toast" role="status" aria-live="polite"></div>
 
         <section class="df-hero">
-            <h1 class="df-hero__name">Dzikri Faza</h1>
+            <h1 class="df-hero__name">Dzikri Faza Hauna Kusnadi</h1>
             <p class="df-hero__pitch">I build <b>AI agents, RAG systems and chatbots</b> for real business use, currently on Astrid AI at Indosat Ooredoo Hutchison.</p>
         </section>
 
